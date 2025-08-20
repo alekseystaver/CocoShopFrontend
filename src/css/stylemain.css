@@ -1,0 +1,374 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+
+}
+.product-slider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin-bottom: 20px;
+    padding: 0 50px; /* Добавляем отступы для кнопок */
+}
+
+.product-grid {
+    display: flex;
+    scroll-behavior: smooth;
+    gap: 20px;
+    padding: 10px;
+    flex-wrap: nowrap; /* Предотвращаем перенос элементов */
+    width: 100%;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.product-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.scroll-button {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.scroll-button:hover {
+    background-color: #f0f0f0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.scroll-button.left {
+    left: 5px;
+}
+
+.scroll-button.right {
+    right: 5px;
+}
+  
+a {
+    text-decoration: none; /* Убираем подчеркивание */
+    color: inherit; /* Сохраняем цвет текста */
+}
+a:hover p, a:focus p {
+    color: #FFD700; /* Цвет подсветки (например, золотой) */
+}
+
+.app-container{
+    margin: 0 auto;
+    max-width: 1200px;
+}
+.header {
+    background-color: #e8e8e8; /* Светлый фон панели */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    color: black;
+}
+
+.logo h1 {
+    font-size: 24px;
+    line-height: 1.2;
+    margin-left: 20px;
+    font-weight: bold;
+}
+.logo a:hover{
+    color: #e67e22;
+    transition: color 0.3s ease;
+}
+body {
+    margin: 0;
+    padding: 0;
+    position: relative;
+    height: 100vh;
+}
+
+
+.model-selector {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+
+.model-selector i {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.model-selector select {
+    font-size: 16px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.custom-select {
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: #fff;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+
+.custom-select i {
+    font-size: 20px;
+    margin-right: 10px;
+    color: gray;
+}
+
+/* Стилизация самого селекта */
+.custom-select select {
+    appearance: none; /* Убираем стандартную стрелку */
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: #333;
+    padding-right: 20px;
+    cursor: pointer;
+}
+
+.custom-select select:focus {
+    outline: none;
+}
+
+/* Псевдоэлемент для стрелки */
+.custom-select::after {
+    content: '\25BC'; /* Стрелка вниз */
+    position: absolute;
+    right: 10px;
+    font-size: 12px;
+    color: #333;
+}
+
+/* Стили для иконок */
+.icons {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.icon {
+    position: relative;
+    margin-left: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    text-decoration: none;
+    color: gray; /* Цвет иконки */
+}
+
+.icon i {
+    font-size: 24px;
+}
+
+.icon:hover {
+    color: black; /* Изменение цвета при наведении */
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: orange;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 5px;
+    font-size: 12px;
+}
+
+.cart-icon, .heart-icon {
+    font-family: 'Arial', sans-serif;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #000;
+    border-radius: 20px;
+    padding-left: 10px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 50px auto;
+    color: white;
+}
+.text-container h1 {
+    font-size: 28px;
+    font-weight: 500;
+}
+.image-container {
+    align-self: flex-end;
+    padding: 0px;
+    margin-bottom: 0px;
+}
+.image-container img {
+    max-width: 250px;
+    border-radius: 10px;
+    background: none;
+}
+
+
+h2 {
+    margin-bottom: 40px;
+    margin-top: 40px;
+
+    font-size: 24px;
+    color: #555;
+}
+.logo-link:hover .logo {
+    color: #e67e22; /* Опционально: изменяем цвет при наведении */
+}
+
+footer {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer-center, .footer-right {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-btn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.footer-btn:hover {
+    color: #e67e22;
+}
+.language {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.active-lang {
+    color: #e67e22;
+}
+.footer-left a:hover{
+    color: #e67e22;
+    transition: color 0.3s ease;
+}
+
+/* .search-container {
+    position: relative;
+    width: 300px;
+    margin: 0 20px;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    border: 1px solid #e8e8e8;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  
+  .search-input:focus {
+    outline: none;
+    border-color: #e67e22;
+    box-shadow: 0 0 5px rgba(230, 126, 34, 0.3);
+  }
+  
+  .search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    margin-top: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+  
+  .suggestion-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .suggestion-item:hover {
+    background-color: #f8f8f8;
+  }
+  
+  .suggestion-image {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 10px;
+  }
+  
+  .suggestion-details {
+    flex: 1;
+  }
+  
+  .suggestion-name {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 2px;
+  }
+  
+  .suggestion-price {
+    font-size: 12px;
+    color: #e67e22;
+    font-weight: bold;
+  }
+  
+  .loading-indicator {
+    text-align: center;
+    padding: 10px;
+    color: #666;
+  }
+  
+  .no-results {
+    text-align: center;
+    padding: 15px;
+    color: #666;
+  } */
