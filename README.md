@@ -1,7 +1,5 @@
 # CocoshopFrontend
 
-![CocoshopFrontend Logo](path_to_your_logo_image)
-
 ## Описание
 
 **CocoshopFrontend** — это фронтенд-часть онлайн-магазина, разработанная с использованием React. Этот проект предоставляет пользователям удобный интерфейс для просмотра и покупки товаров.
@@ -45,14 +43,14 @@
 - Redux (если используется)
 - React Router
 - Axios (для HTTP-запросов)
-- Bootstrap / Material-UI (или другая библиотека компонентов)
+- Bootstrap
 
 ## Установка
 
 1. Клонируйте репозиторий:
 
    ```bash
-    git clone https://github.com/Slate2d/CocoshopFrontend.git
+    git clone https://github.com/alekseystaver/CocoshopFrontend.git
 
 2. Перейдите в директорию проекта:
 
