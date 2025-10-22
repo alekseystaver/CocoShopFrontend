@@ -40,7 +40,7 @@
 ## Технологии
 
 - React
-- Redux (если используется)
+- Redux 
 - React Router
 - Axios (для HTTP-запросов)
 - Bootstrap
